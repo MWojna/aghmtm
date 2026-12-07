@@ -19,9 +19,9 @@ def signal_generator(n, fs, tabela):
 
 # [freq, phase_shift, amplitude, offset]
 parametry = [
-    [5, 0, 1, 0],
-    [15, 90, 0.5, 0.2],
-    [30, -45, 0.25, 0]
+    [2, 0, 1, 0],
+    [3 * 2, 0, 1/3, 0],
+    [5 * 2, 0, 1/5, 0]
 ]
 
 t, y = signal_generator(2000, 2000, parametry)
